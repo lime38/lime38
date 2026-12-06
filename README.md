@@ -6,9 +6,9 @@ Local councils decide budgets, welfare, and safety for millions of people, but t
 
 > **Every AI-generated sentence traces back to the original transcript** — document ID + utterance position + verbatim quote. If it can't be traced, it isn't published.
 
-## What's running today(26-11-27)
+## What's running today(26-12-05)
 
-- 📚 **269,000+ transcripts** collected from **238 local councils**
+- 📚 **271,000+ transcripts** collected from **238 local councils**
 - 📰 **13,200+ issue briefs** published, **27 councils live**
 - 🔗 **10,100+ tracked promises** by officials — each with its follow-up status and source anchor
 - 🧭 An editor, not a judge: issues are curated by impact on people's lives, never scored or ranked
