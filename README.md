@@ -21,6 +21,7 @@ Source traceability & provenance-first LLM pipelines · large-scale document pro
 - Jalhana Assembly : https://jalhana.com/assembly
 - Blog : https://jalhana.com/blog/
 - Thread : https://www.threads.com/@lime.jung
+- YouTube : https://www.youtube.com/@jalhana
 
 ## Featured
 
